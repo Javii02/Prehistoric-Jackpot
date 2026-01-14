@@ -1,0 +1,390 @@
+/* Estilo general */
+* {
+    font-family: 'Lobster', cursive;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url('./../assets/lobby/fondo.png');
+}
+
+/* Estilo de la cabecera */
+.contenidoHeader {
+    background-color: rgba(255, 255, 255);
+    border: 3px solid #03551f;
+    border-radius: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 15px;
+}
+
+.header img {
+    width: 200px;
+    height: auto;
+    border-radius: 50%;
+    border: 5px solid #03551f;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.header h1 {
+    color: #023d16;
+    font-size: 50px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    margin-left: 20px;
+}
+
+/* Contenedor para el reloj */
+.contenedorDatos {
+    position: absolute;
+    right: 20px;
+    top: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.reloj-container {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid #03551f;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    width: max-content;
+    margin-top: -20px;
+}
+
+#reloj {
+    font-size: 30px;
+    color: #05752a;
+    font-weight: bold;
+    width: 100px;
+}
+
+.inicioSesion {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid #03551f;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    width: max-content;
+    margin-top: 50px;
+}
+
+.inicioSesion a {
+    font-size: 18px;
+    color: #05752a;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.inicioSesion:hover {
+    background-color: rgba(255, 255, 255, 1);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+@keyframes borderPulse {
+    0% {
+        border-color: #ffcc00;
+        box-shadow: 0px 0px 20px 5px rgba(255, 204, 0, 1);
+    }
+    50% {
+        border-color: #ff9900;
+        box-shadow: 0px 0px 30px 10px rgba(255, 204, 0, 1);
+    }
+    100% {
+        border-color: #ffcc00;
+        box-shadow: 0px 0px 20px 5px rgba(255, 204, 0, 1);
+    }
+}
+
+/* Estilo del cuerpo */
+.contenidoCasino {
+    padding: 50px;
+    text-align: center;
+    border: 2px solid #ffcc00;
+    border-radius: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+    box-shadow: 0 4px 30px rgba(139, 69, 19, 0.5);
+    background-color: rgba(255, 255, 255, 0.85);
+    animation: borderPulse 2s ease-in-out infinite;
+}
+
+/* Carrusel */
+.carrusel-juegos {
+    position: relative;
+    max-width: 800px;
+    margin: 20px auto;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.contenedor-carrusel {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.carrusel-slide {
+    min-width: 100%;
+    box-sizing: border-box;
+}
+
+.carrusel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #ffcc00;
+}
+
+.carrusel-izquierda, .carrusel-derecha {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 10;
+}
+
+.carrusel-izquierda img, .carrusel-derecha img {
+    width: 50px; 
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+
+.carrusel-izquierda:hover img, .carrusel-derecha:hover img {
+    transform: scale(1.1);
+}
+
+/* Espaciado de los botones */
+.carrusel-izquierda {
+    left: 10px;
+}
+
+.carrusel-derecha {
+    right: 10px;
+}
+
+/* Estilo del footer */
+.contenidoFooter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 3px solid #03551f; 
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.links-footer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 80px;
+    margin: 20px 0;
+}
+
+.contenedores-footer1 h3, .contenedores-footer2 h3, .contenedores-footer3 h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #05752a;
+}
+
+.contenedores-footer1 ul, .contenedores-footer2 ul, .contenedores-footer3 ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.contenedores-footer1 a, .contenedores-footer2 a, .contenedores-footer3 a {
+    color: #023d16;
+    text-decoration: none;
+    transition: color 0.3s;
+    font-size: 16px;
+}
+
+.contenedores-footer1 ul li a:hover, .contenedores-footer2 ul li a:hover, .contenedores-footer3 ul li a:hover {
+    color: #ffcc00;
+}
+
+.responsabilidad, .copyright {
+    font-size: 14px;
+    color: #023d16;
+    margin-top: 10px;
+}
+
+/* Estilo para tabletas */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .contenidoHeader {
+        padding: 15px;
+        border: 2px solid #ffff00;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .header img {
+        width: 150px;
+        height: auto;
+        margin-bottom: 10px;
+    }
+
+    .header h1 {
+        font-size: 40px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .contenidoCasino {
+        padding: 40px;
+        max-width: 90%;
+        margin: 20px auto;
+    }
+
+    .carrusel-juegos {
+        height: 400px;
+    }
+
+    .carrusel-izquierda, .carrusel-derecha {
+        width: 40px;
+    }
+
+    .carrusel-izquierda img, .carrusel-derecha img {
+        width: 40px;
+    }
+
+    .links-footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        width: 100%;
+        max-width: 1200px;
+        gap: 20px; 
+    }
+
+    .contenedores-footer1,
+    .contenedores-footer2,
+    .contenedores-footer3 {
+        flex: 1 1 45%;
+        padding: 10px;
+        margin: 10px;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+        color: #05752a;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    a {
+        color: #023d16;
+        text-decoration: none;
+        transition: color 0.3s;
+        font-size: 16px;
+    }
+
+    .responsabilidad,
+    .copyright {
+        text-align: center;
+        padding: 10px;
+        width: 100%;
+    }
+
+    .responsabilidad p,
+    .copyright p {
+        font-size: 14px;
+    }
+}
+
+/* Estilo para móviles */
+@media (max-width: 768px) {
+
+    .contenidoHeader {
+        padding: 10px;
+        border: 1px solid #ffff00;
+    }
+    
+    .header {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+    }
+
+    .header img {
+        width: 120px;
+        height: auto;
+        margin-bottom: 10px;
+    }
+
+    .header h1 {
+        margin-top: -10px;
+        margin-bottom: 50px;
+        font-size: 30px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .reloj-container{
+        display: none;
+    }
+
+    .inicioSesion {
+        margin-top: 170px;
+        margin-right: 100px;
+    }
+
+    .contenidoCasino {
+        padding: 30px;
+        max-width: 95%;
+        margin: 20px auto;
+    }
+
+    .carrusel-juegos {
+        height: 300px;
+    }
+
+    .carrusel-izquierda, .carrusel-derecha {
+        width: 30px;
+    }
+
+    .carrusel-izquierda img, .carrusel-derecha img {
+        width: 30px;
+    }
+
+    .contenidoFooter {
+        padding: 10px;
+        gap: 15px;
+    }
+
+    .links-footer {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contenedores-footer h3 {
+        font-size: 20px;
+    }
+
+    .contenedores-footer ul li a {
+        font-size: 14px;
+    }
+}
