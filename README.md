@@ -237,7 +237,7 @@ public class ProyectoCasinoApplication {
 3. En la pantalla principal, haz clic en `New` y selecciona `Empty Project`.
 
 <p align="center">
-  <img src="https://github.com/Javii02/Proyecto_Casino/blob/main/ContenidoREADME/Imagen7.png" width="90%">
+  <img src="https://github.com/Javii02/Prehistoric-Jackpot/blob/main/ContenidoREADME/Imagen7.png" width="90%">
 </p>
 
 
@@ -252,7 +252,7 @@ public class ProyectoCasinoApplication {
 4. Haz clic en `Connect` y copia la **Connection URL** de la pestaña `Public Network`.
 
 <p align="center">
-  <img src="https://github.com/Javii02/Proyecto_Casino/blob/main/ContenidoREADME/Imagen11.png" width="90%">
+  <img src="https://github.com/Javii02/Prehistoric-Jackpot/blob/main/ContenidoREADME/Imagen11.png" width="90%">
 </p>
 
 
@@ -335,13 +335,13 @@ Database: railway
 
 Ahora tienes que irte a tu gestor de bases de datos , y aquí tendrás que rellenar los campos con los datos anteriormente recogidos. Al darle aceptar te saldrá un advertencia, la cierras y aceptas.
 
-<img src="https://github.com/Javii02/Proyecto_Casino/blob/main/ContenidoREADME/Imagen13.png" width="1000" height="auto" align="center">
+<img src="https://github.com/Javii02/Prehistoric-Jackpot/blob/main/ContenidoREADME/Imagen13.png" width="1000" height="auto" align="center">
 
 ---
 
 Una vez hayas creado la conexión correctamente en Railway, en el servicio de base de datos elegido tiene que salirte así. Si no te salen las tablas en el despliegue, significa que tendrás que ejecutar el script de tu modelo en tu nueva conexión.
 
-<img src="https://github.com/Javii02/Proyecto_Casino/blob/main/ContenidoREADME/Imagen14.png" width="1000" height="auto" align="center">
+<img src="https://github.com/Javii02/Prehistoric-Jackpot/blob/main/ContenidoREADME/Imagen14.png" width="1000" height="auto" align="center">
 
 ## 7. Configurar final en Railway
 
@@ -352,17 +352,17 @@ Por último lo que tienes que hacer es crear otro servicio.
 3. Espera a que el servicio se despliegue y dale a `Deploy`.
 4. Recuerda tener los commits al dia ya que desplegará la última version desponible en el GitHub.
 
-<img src="https://github.com/Javii02/Proyecto_Casino/blob/main/ContenidoREADME/Imagen19.png" width="1000" height="auto" align="center">
+<img src="https://github.com/Javii02/Prehistoric-Jackpot/blob/main/ContenidoREADME/Imagen19.png" width="1000" height="auto" align="center">
 
 ---
 
 Una vez desplegado con exito, en el servicio donde tienes el proyecto de GitHub, te vas al apartado de **Settings**, bajas a la sección de **Networking**, le das a generate domain, tiene que quedarte así.
 
-<img src="https://github.com/Javii02/Proyecto_Casino/blob/main/ContenidoREADME/Imagen21.png" width="1000" height="auto" align="center">
+<img src="https://github.com/Javii02/Prehistoric-Jackpot/blob/main/ContenidoREADME/Imagen21.png" width="1000" height="auto" align="center">
 
 Después de generar el dominio, si lo visitas verás tu página
 
-<img src="https://github.com/Javii02/Proyecto_Casino/blob/main/ContenidoREADME/Imagen22.png" width="1000" height="auto" align="center">
+<img src="https://github.com/Javii02/Prehistoric-Jackpot/blob/main/ContenidoREADME/Imagen22.png" width="1000" height="auto" align="center">
 
 # Link del despliegue
 
