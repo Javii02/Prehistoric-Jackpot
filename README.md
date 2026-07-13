@@ -363,7 +363,3 @@ Una vez desplegado con exito, en el servicio donde tienes el proyecto de GitHub,
 Después de generar el dominio, si lo visitas verás tu página
 
 <img src="https://github.com/Javii02/Prehistoric-Jackpot/blob/main/ContenidoREADME/Imagen22.png" width="1000" height="auto" align="center">
-
-# Link del despliegue
-
-Ve a la página del despliegue **[Proyecto_Casino](https://proyecto-casino-desplegado-production.up.railway.app/)**.
